@@ -21,8 +21,10 @@ npm run dev
 
 ## Структура
 
+```
 frontend/src/
 ├── app/         # роутинг, лейаут, глобальные стили
 ├── widgets/     # составные блоки (Header, HeaderNavigation, BannerCarousel)
 ├── shared/ui/   # переиспользуемые UI-компоненты (Button, Logo, SearchBar, HeaderMenu)
 └── assets/      # изображения и иконки
+```
