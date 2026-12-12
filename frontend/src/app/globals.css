@@ -8,13 +8,21 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-brand: #ffdd00; 
+  --color-gray: #9e9b98;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
+@layer components {
+  .icon {
+    fill: #9e9b98;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    --background: #2a2927;
     --foreground: #ededed;
   }
 }
