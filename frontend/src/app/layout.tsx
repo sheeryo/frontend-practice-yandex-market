@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Header } from '@/widgets/Header/Header';
+import { Footer } from '@/widgets/Footer/Footer';
 import { HeaderNavigation } from "@/widgets/HeaderNavigation";
 import { BannerCarousel } from "@/widgets/BannerCarousel";
 import { Inter } from 'next/font/google';
@@ -23,7 +24,9 @@ export default function RootLayout({children}: {children: React.ReactNode}){
           <main className="flex-1">
             {children}
           </main>
+          <Footer />
         </div>
+        
       </body>
     </html>
   )

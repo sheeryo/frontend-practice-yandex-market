@@ -1,0 +1,10 @@
+import { products } from '@/shared/mocks/products';
+import { ProductCard } from '@/entities/ProductCard';
+
+export function ProductList(){
+    return(
+        <div className="grid grid-cols-6 gap-6 py-4">
+            {products.map((e)=><ProductCard key={e.id} product={e} />)}
+        </div>
+    );
+}
