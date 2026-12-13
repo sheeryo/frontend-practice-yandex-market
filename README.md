@@ -24,7 +24,10 @@ npm run dev
 ```
 frontend/src/
 ├── app/         # роутинг, лейаут, глобальные стили
-├── widgets/     # составные блоки (Header, HeaderNavigation, BannerCarousel)
-├── shared/ui/   # переиспользуемые UI-компоненты (Button, Logo, SearchBar, HeaderMenu)
+├── widgets/     # составные блоки (Header, HeaderNavigation, BannerCarousel, и т.д. )
+├── shared
+|   └── ui       # переиспользуемые UI-компоненты (Button, Logo, SearchBar, HeaderMenu)
+|   └── mocks    # массив products
 └── assets/      # изображения и иконки
+└── entities/    # бизнес-сущности
 ```
