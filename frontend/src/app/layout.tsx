@@ -20,7 +20,9 @@ export default function RootLayout({children}: {children: React.ReactNode}){
         <div className="mx-auto flex flex-col w-full px-4 md:px-10 xl:px-48">
           <Header />
           <HeaderNavigation />
+
           <BannerCarousel />
+
           <main className="flex-1">
             {children}
           </main>
