@@ -21,8 +21,6 @@ export default function RootLayout({children}: {children: React.ReactNode}){
           <Header />
           <HeaderNavigation />
 
-          <BannerCarousel />
-
           <main className="flex-1">
             {children}
           </main>

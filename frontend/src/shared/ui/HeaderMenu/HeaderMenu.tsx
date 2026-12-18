@@ -40,7 +40,7 @@ export function HeaderMenu(){
                 </Link>
             </li>
             <li>
-                <Link href='/' className='block shrink-0'>
+                <Link href='/profile' className='block shrink-0'>
                     <Image
                         src={ProfilePic}
                         alt='Профиль пользователя'
