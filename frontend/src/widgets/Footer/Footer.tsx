@@ -17,7 +17,7 @@ export function Footer(){
     
     return(
         <>
-            <div className="border-t border-[#3e3d3c] py-8 my-24 grid grid-cols-4 gap-12">
+            <div className="-mx-48 px-48 border-t border-[#3e3d3c] py-8 my-24 grid grid-cols-4 gap-12">
 
                 <div className="flex flex-col">
                     <h3 className='font-bold text-2xl'>Покупайте в приложении, так еще удобнее</h3>

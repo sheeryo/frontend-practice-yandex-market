@@ -4,9 +4,9 @@ import type { Product } from './types';
 
 export function ProductCard({ product }: { product: Product }){
     return(
-        <Link href='/'>
-            <div className='border-1 rounded-xl w-[150px] h-[200px] md:w-[225px] md:h-[300px]'>
-                <Image src={product.image} alt={product.title} />
+        <Link href={`/product/${product.id}`}>
+            <div className='relative overflow-hidden rounded-xl w-[150px] h-[200px] md:w-[225px] md:h-[300px]'>
+                <Image src={product.image} alt={product.title} fill className='object-cover'/>
             </div>
             <div className='flex items-center justify-center'>
                 <p className='text-gray'>•••••</p>

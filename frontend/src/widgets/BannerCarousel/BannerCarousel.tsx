@@ -44,7 +44,7 @@ return (
 
     <div
         ref={sliderRef}
-        className="rounded-xl py-0 px-0 no-scrollbar flex w-full snap-x snap-mandatory flex-row gap-4 overflow-x-auto"
+        className="rounded-xl py-0 px-0 flex w-full snap-x snap-mandatory flex-row gap-4 overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
     >
         {banners.map((e) => (
         <div key={e.id} className="shrink-0 snap-center">
