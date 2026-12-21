@@ -36,7 +36,7 @@ export function ProductListRow({ excludeId }: { excludeId?: number }) {
         className='flex flex-row gap-4 overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'
       >
         {visibleProducts.map((product) => (
-          <div key={product.id} className='shrink-0'>
+          <div key={product.id} className='shrink-0 w-[225px]'>
             <ProductCard product={product} />
           </div>
         ))}

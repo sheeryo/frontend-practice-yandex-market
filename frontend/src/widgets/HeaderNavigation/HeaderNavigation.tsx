@@ -16,9 +16,9 @@ export function HeaderNavigation() {
   const linkClass = 'transition-colors duration-300 hover:text-[#f5523a]';
 
   return (
-    <nav className="flex items-center justify-between py-3 text-m">
+    <nav className="flex items-center justify-between py-3 text-m gap-6">
         {/* левые ссылки */}
-        <ul className="flex items-center gap-6">
+        <ul className="flex items-center gap-6 shrink-0">
         {LEFT_LINKS.map((item) => (
             <li key={item.label}>
             <Link href={item.href} className={linkClass}>
@@ -29,7 +29,7 @@ export function HeaderNavigation() {
         </ul>
 
     
-        <ul className="flex items-center gap-6">
+        <ul className="flex items-center gap-6 shrink-0">
             {RIGHT_LINKS.map((item) => (
                 <li key={item.label}>
                 <Link href={item.href} className={linkClass}>

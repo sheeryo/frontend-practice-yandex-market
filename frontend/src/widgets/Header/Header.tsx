@@ -6,7 +6,7 @@ import { HeaderMenu } from '@/shared/ui/HeaderMenu';
 export function Header(){
     return(
         <header className="w-full">
-            <div className='flex justify-between items-center gap-4 px-6 py-3 mx-auto'>
+            <div className='flex justify-between items-center gap-4 py-3 mx-auto w-full'>
                 <div>
                     <Logo />
                 </div>

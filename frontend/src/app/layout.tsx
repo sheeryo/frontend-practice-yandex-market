@@ -18,7 +18,11 @@ export default function RootLayout({children}: {children: React.ReactNode}){
     <html lang="ru">
       <body className={`${inter.className} flex min-h-screen flex-col`}>
         <div className="mx-auto flex flex-col w-full px-4 md:px-10 xl:px-48">
-          <Header />
+
+          <div className="sticky top-0 z-50 bg-background">
+            <Header />
+          </div>
+    
           <HeaderNavigation />
 
           <main className="flex-1">
